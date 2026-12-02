@@ -9,6 +9,10 @@
 // },
 window.journalEntriesData = [
   {
+    date: "12-02-26",
+    text: `Grateful. Working hard. We out here livin' life. Mashallah.`
+  },
+  {
     date: "11-09-26",
     text: `Been grinding Public Bearings dawg. I ain't got no time to journal haha.`
   },
