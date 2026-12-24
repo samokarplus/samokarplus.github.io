@@ -1,19 +1,19 @@
 {
   "connected": true,
   "year": 2026,
-  "miles": 1150.6,
-  "elevationFeet": 185686,
-  "activityCount": 228,
-  "runMiles": 1150.6,
-  "runElevationFeet": 174016,
-  "runCount": 228,
+  "miles": 1158.5,
+  "elevationFeet": 186512,
+  "activityCount": 229,
+  "runMiles": 1158.5,
+  "runElevationFeet": 174843,
+  "runCount": 229,
   "walkMiles": 133.5,
   "walkElevationFeet": 11670,
   "walkCount": 51,
-  "totalElevationFeet": 185686,
+  "totalElevationFeet": 186512,
   "bikeMiles": 278.6,
-  "bikeCount": 49,
+  "bikeCount": 50,
   "swimMiles": 26.35,
   "swimCount": 40,
-  "updatedAt": "2026-12-23T18:59:45+00:00"
+  "updatedAt": "2026-12-24T18:44:41+00:00"
 }
