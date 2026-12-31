@@ -25,7 +25,7 @@ window.mySiteSettings = {
   carousels: {
     baby:   { show: true, title: "Baby Samo" },
     older:  { show: true, title: "Older Samo" },
-    couple: { show: true, title: "Zooboo Booboo Teeny Tiny Baby" }
+    couple: { show: true, title: "Baby Z" }
   },
 
   // THE BIG SECTIONS. "title" is the big heading on the page, "menu" is the word in the dropdown menu.
